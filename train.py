@@ -15,10 +15,7 @@ from sklearn.metrics import (
 
 # Load dataset
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-data = pd.read_csv(
-    os.path.join(BASE_DIR, "student_data.csv"),
-    sep=";"
-)
+data = pd.read_csv(os.path.join(BASE_DIR, "student_data.csv"))
 
 # Features and target
 X = data[['studytime', 'failures', 'absences', 'G1', 'G2']]
