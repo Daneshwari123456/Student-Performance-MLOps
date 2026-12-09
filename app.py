@@ -4,10 +4,7 @@ import pandas as pd
 import joblib
 
 # Load trained model
-model = joblib.load(
-    "Student_Performance_MLOps/student_model.pkl"
-)
-
+model = joblib.load("student_model.pkl")
 # Website title
 st.title("🎓 Student Performance Prediction")
 st.write("Predict student final exam scores using Machine Learning.")
