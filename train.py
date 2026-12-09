@@ -65,9 +65,10 @@ with mlflow.start_run():
     mlflow.log_metric("R2_Score", r2)
 
     mlflow.sklearn.log_model(
-        model,
-        name="student_g3_regressor"
-    )
+    model,
+    name="student_g3_regressor",
+    skops_trusted_types=["sklearn.tree._tree.Tree"]
+)
 
 print("Training completed successfully!")
 print("Model saved as student_model.pkl")
